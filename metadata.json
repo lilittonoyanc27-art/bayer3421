@@ -1,0 +1,6 @@
+{
+  "name": "DJ de los números",
+  "description": "An interactive DJ-themed educational game to master Spanish numbers in Russian and Armenian languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
